@@ -25,7 +25,7 @@ When I'm not coding, I'm shooting photos or catching live music around Toronto.
 
 - Currently building an **AI system-architect: flowmind** with Next.js 15, prisma, google-gemini, trigger and liveblock.
 - Studying **RAG Systems and Computer Vision**
-- Working as an **AI data annotator** on Mercor and Aligneer: rubric-based model evaluation & SxS comparisons
+- Working as an **Agentic Evaluation Specialist** @ Cohere, turning agentic coding tasks into multi-turn evaluations and grading model outputs against structured rubrics.
 
 ---
 
@@ -80,13 +80,14 @@ When I'm not coding, I'm shooting photos or catching live music around Toronto.
 ---
 
 ## What I'm Working On
-
 | Project | Stack | Status |
 |---|---|---|
-| Insurance Platform | Next.js 15, Keycloak, Docker, PostgreSQL, MongoDB | 🔨 In Progress |
-| AI Model Evaluation | Rubric scoring, SxS comparisons, audio annotation | ✅ Active |
-| LeetCode Grind | Java — DP, Trees, Binary Search | 🔄 Ongoing |
-
+| Clearline | Python, FastAPI, Cohere, pgvector, Keycloak, Kubernetes | 🔨 In Progress |
+| Toronto Life | TypeScript, React, Babylon.js, Node.js, PostgreSQL, Fly.io | 🚀 Live |
+| Flowmind | Next.js, TypeScript, Liveblocks, Trigger.dev, Gemini | 🚀 Live |
+| gesturelab | Python, MediaPipe, OpenCV, scikit-learn | ✅ Complete |
+| Agentic Evaluation at Cohere | Multi-turn agent tasks, pytest verifiers, rubric grading | ✅ Active |
+| DSA Practice | Python: DP, Trees, Graphs, Binary Search | 🔄 Ongoing |
 ---
 
 <div align="center">
